@@ -1,0 +1,1 @@
+added social application fb app data in admin, chosen sites localhost
