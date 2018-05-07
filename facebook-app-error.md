@@ -1,1 +1,1 @@
-added social application fb app data in admin, chosen sites localhost
+added social application fb app data in admin, chosen sites localhost 127.0.0.1:8000
